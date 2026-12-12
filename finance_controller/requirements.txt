@@ -1,0 +1,4 @@
+# Core pipeline (generate / reconcile / evaluate / explain)
+pandas>=2.0
+numpy>=1.26
+anthropic>=0.40        # optional - the explainer falls back to templates without it

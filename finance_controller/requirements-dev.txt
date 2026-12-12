@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy>=1.11            # benchmark confidence intervals
+matplotlib>=3.8        # benchmark figures
+pytest>=8.0

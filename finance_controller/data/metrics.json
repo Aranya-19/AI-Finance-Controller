@@ -1,13 +1,79 @@
 {
   "total_ledger_entities": 117,
+  "true_exceptions": 55,
   "auto_match_precision": 1.0,
+  "auto_match_precision_ci95": [
+    0.9417,
+    1.0
+  ],
   "false_reconciliation_rate": 0.0,
+  "false_reconciliation_count": 0,
+  "false_reconciliation_value": 0.0,
   "exception_detection_recall": 1.0,
+  "exception_detection_recall_ci95": [
+    0.9347,
+    1.0
+  ],
+  "auto_resolved_count": 62,
   "resolution_rate": 0.5299,
+  "straight_through_rate_on_clean": 1.0,
+  "false_alarm_rate_on_clean": 0.0,
+  "triage_agreement_on_exceptions": 1.0,
   "unresolved_count": 39,
   "unresolved_rupee_value": 99514.72,
   "human_review_count": 16,
   "human_review_value": 34707.28,
+  "by_true_case_type": {
+    "CLEAN_MATCH": {
+      "n": 62,
+      "auto_resolved": 62,
+      "routed_to_review": 0,
+      "routed_to_exception": 0,
+      "abstained": 0
+    },
+    "DELAYED_SETTLEMENT": {
+      "n": 7,
+      "auto_resolved": 0,
+      "routed_to_review": 7,
+      "routed_to_exception": 0,
+      "abstained": 0
+    },
+    "DUPLICATE_BANK_ENTRY": {
+      "n": 2,
+      "auto_resolved": 0,
+      "routed_to_review": 0,
+      "routed_to_exception": 0,
+      "abstained": 2
+    },
+    "MISSING_SETTLEMENT": {
+      "n": 15,
+      "auto_resolved": 0,
+      "routed_to_review": 0,
+      "routed_to_exception": 15,
+      "abstained": 0
+    },
+    "PAYMENT_STATE_AMBIGUITY": {
+      "n": 12,
+      "auto_resolved": 0,
+      "routed_to_review": 0,
+      "routed_to_exception": 0,
+      "abstained": 12
+    },
+    "REFUND_EXCEPTION": {
+      "n": 11,
+      "auto_resolved": 0,
+      "routed_to_review": 6,
+      "routed_to_exception": 5,
+      "abstained": 0
+    },
+    "SETTLEMENT_VARIANCE": {
+      "n": 8,
+      "auto_resolved": 0,
+      "routed_to_review": 3,
+      "routed_to_exception": 5,
+      "abstained": 0
+    }
+  },
   "by_payment_method": {
     "CARD": {
       "total": 29,
