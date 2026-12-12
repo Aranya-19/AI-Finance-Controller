@@ -22,7 +22,7 @@ Against an unrelated bank statement (placebo test) the controller auto-resolves 
 
 ![overview](results/figures/benchmark_overview.png)
 
-Full tables with confidence intervals: [`results/benchmark_summary.md`](results/benchmark_summary.md).
+Interactive version: [`docs/dashboard.html`](docs/dashboard.html). Full tables with confidence intervals: [`results/benchmark_summary.md`](results/benchmark_summary.md).
 
 ## Real data vs simulated data
 
