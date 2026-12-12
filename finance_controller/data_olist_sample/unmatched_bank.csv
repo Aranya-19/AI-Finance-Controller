@@ -1,0 +1,15 @@
+bank_txn_id,bank_reference,txn_type,amount,value_date,narration,amount_rupees,reason
+TXN2586161412,749696332953,credit,6466,2018-03-06,GST PAYMENT,64.66,No ledger entry points at this bank transaction.
+TXN0265540598,726405127311,debit,433594,2018-03-06,UPI/CR/OTHER PARTY,4335.94,No ledger entry points at this bank transaction.
+TXN2684027402,647728294054,credit,8776,2018-03-08,RTGS CR-647728294054-RAZORPAY SOFTWARE,87.76,No ledger entry points at this bank transaction.
+TXN9667168315,104383659066,credit,12326,2018-03-09,GST PAYMENT,123.26,No ledger entry points at this bank transaction.
+TXN6398966755,315629183855,credit,1644,2018-03-14,UPI/CR/OTHER PARTY,16.44,No ledger entry points at this bank transaction.
+TXN4767190058,460660217873,credit,5151,2018-03-16,NEFT SETTLEMENT 460660217873,51.51,No ledger entry points at this bank transaction.
+TXN3316807830,355390048488,debit,133891,2018-03-22,UPI/CR/OTHER PARTY,1338.91,No ledger entry points at this bank transaction.
+TXN4319169227,630849102598,debit,334770,2018-03-22,UPI/CR/OTHER PARTY,3347.7,No ledger entry points at this bank transaction.
+TXN2324614375,237422684330,credit,5007,2018-03-24,GST PAYMENT,50.07,No ledger entry points at this bank transaction.
+TXN5322496748,831717508776,debit,380872,2018-03-26,GST PAYMENT,3808.72,No ledger entry points at this bank transaction.
+TXN9727951840,922950485010,credit,12854,2018-03-30,RTGS CR-922950485010-RAZORPAY SOFTWARE,128.54,No ledger entry points at this bank transaction.
+TXN6938345118,703949438813,credit,5645,2018-04-03,NEFT CR SALARY REIMB,56.45,No ledger entry points at this bank transaction.
+TXN0433150979,605901601501,debit,235398,2018-04-09,ATM/VENDOR PAYMENT,2353.98,No ledger entry points at this bank transaction.
+TXN6681036702,206899812407,credit,6347,2018-04-15,ATM/VENDOR PAYMENT,63.47,No ledger entry points at this bank transaction.

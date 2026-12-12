@@ -1,0 +1,3 @@
+bank_txn_id,bank_reference,txn_type,amount,value_date,narration,amount_rupees,reason
+TXN4989569477,813812970842,credit,415959,2026-08-30 16:59:00,NEFT SETTLEMENT 813812970842 DUP,4159.59,No ledger entry points at this bank transaction.
+TXN5129950896,592350069055,credit,267071,2026-08-05 04:17:00,NEFT SETTLEMENT 592350069055 DUP,2670.71,No ledger entry points at this bank transaction.

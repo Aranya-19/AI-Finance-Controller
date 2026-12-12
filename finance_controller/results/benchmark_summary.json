@@ -1,0 +1,749 @@
+{
+  "realistic": [
+    {
+      "system": "naive_reference",
+      "false_reconciliation_rate": {
+        "mean": 0.06743,
+        "sd": 0.005378568582810856,
+        "ci95": [
+          0.06358240382004941,
+          0.0712775961799506
+        ],
+        "n": 10
+      },
+      "false_reconciliation_count": {
+        "mean": 305.4,
+        "sd": 24.318260171685345,
+        "ci95": [
+          288.0037646449935,
+          322.79623535500644
+        ],
+        "n": 10
+      },
+      "exception_detection_recall": {
+        "mean": 0.4855899999999999,
+        "sd": 0.019965328280129365,
+        "ci95": [
+          0.47130766453483797,
+          0.49987233546516185
+        ],
+        "n": 10
+      },
+      "resolution_rate": {
+        "mean": 0.70622,
+        "sd": 0.007817757564246512,
+        "ci95": [
+          0.7006275131372118,
+          0.7118124868627881
+        ],
+        "n": 10
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.72573,
+        "sd": 0.008198245069661088,
+        "ci95": [
+          0.719865328772578,
+          0.7315946712274219
+        ],
+        "n": 10
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.27427,
+        "sd": 0.00819824506966109,
+        "ci95": [
+          0.268405328772578,
+          0.280134671227422
+        ],
+        "n": 10
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.42783999999999994,
+        "sd": 0.019982392249177777,
+        "ci95": [
+          0.41354545770673595,
+          0.44213454229326393
+        ],
+        "n": 10
+      },
+      "false_reconciliation_total": 3054,
+      "auto_resolved_total": 45302,
+      "false_reconciliation_ci95_pooled": [
+        0.0651,
+        0.0698
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 10
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 64149,
+      "exceptions_total": 5933
+    },
+    {
+      "system": "amount_date",
+      "false_reconciliation_rate": {
+        "mean": 0.11697000000000002,
+        "sd": 0.006681658144170171,
+        "ci95": [
+          0.11219022970323275,
+          0.12174977029676728
+        ],
+        "n": 10
+      },
+      "false_reconciliation_count": {
+        "mean": 687.9,
+        "sd": 38.57013813244069,
+        "ci95": [
+          660.308585322716,
+          715.491414677284
+        ],
+        "n": 10
+      },
+      "exception_detection_recall": {
+        "mean": 0.48747999999999997,
+        "sd": 0.01846448843952449,
+        "ci95": [
+          0.47427130067957063,
+          0.5006886993204294
+        ],
+        "n": 10
+      },
+      "resolution_rate": {
+        "mean": 0.9168000000000001,
+        "sd": 0.004259629613527974,
+        "ci95": [
+          0.9137528445390857,
+          0.9198471554609144
+        ],
+        "n": 10
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.9579599999999999,
+        "sd": 0.003980843015130231,
+        "ci95": [
+          0.9551122764575414,
+          0.9608077235424585
+        ],
+        "n": 10
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.04204,
+        "sd": 0.003980843015130226,
+        "ci95": [
+          0.03919227645754151,
+          0.04488772354245849
+        ],
+        "n": 10
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.28454999999999997,
+        "sd": 0.01627016697312394,
+        "ci95": [
+          0.27291102369447995,
+          0.29618897630552
+        ],
+        "n": 10
+      },
+      "false_reconciliation_total": 6879,
+      "auto_resolved_total": 58811,
+      "false_reconciliation_ci95_pooled": [
+        0.1144,
+        0.1196
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 10
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 64149,
+      "exceptions_total": 5933
+    },
+    {
+      "system": "strict_rules",
+      "false_reconciliation_rate": {
+        "mean": 0.02683,
+        "sd": 0.003469566095189554,
+        "ci95": [
+          0.02434802193308448,
+          0.02931197806691552
+        ],
+        "n": 10
+      },
+      "false_reconciliation_count": {
+        "mean": 144.7,
+        "sd": 18.54753652405384,
+        "ci95": [
+          131.43189165877493,
+          157.96810834122505
+        ],
+        "n": 10
+      },
+      "exception_detection_recall": {
+        "mean": 0.7567899999999999,
+        "sd": 0.019222235388563262,
+        "ci95": [
+          0.7430392411665974,
+          0.7705407588334023
+        ],
+        "n": 10
+      },
+      "resolution_rate": {
+        "mean": 0.8404900000000002,
+        "sd": 0.005736326737943416,
+        "ci95": [
+          0.8363864790531081,
+          0.8445935209468922
+        ],
+        "n": 10
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.9012699999999999,
+        "sd": 0.005299905659537712,
+        "ci95": [
+          0.8974786758854566,
+          0.9050613241145432
+        ],
+        "n": 10
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.09873000000000001,
+        "sd": 0.005299905659537723,
+        "ci95": [
+          0.0949386758854567,
+          0.10252132411454333
+        ],
+        "n": 10
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.53267,
+        "sd": 0.014822734040805155,
+        "ci95": [
+          0.5220664548385435,
+          0.5432735451614564
+        ],
+        "n": 10
+      },
+      "false_reconciliation_total": 1447,
+      "auto_resolved_total": 53916,
+      "false_reconciliation_ci95_pooled": [
+        0.0255,
+        0.0282
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 10
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 64149,
+      "exceptions_total": 5933
+    },
+    {
+      "system": "controller",
+      "false_reconciliation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 10
+      },
+      "false_reconciliation_count": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 10
+      },
+      "exception_detection_recall": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 10
+      },
+      "resolution_rate": {
+        "mean": 0.8179299999999999,
+        "sd": 0.0068040919061008185,
+        "ci95": [
+          0.8130626458661117,
+          0.8227973541338882
+        ],
+        "n": 10
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.9012699999999999,
+        "sd": 0.005299905659537712,
+        "ci95": [
+          0.8974786758854566,
+          0.9050613241145432
+        ],
+        "n": 10
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.09873000000000001,
+        "sd": 0.005299905659537723,
+        "ci95": [
+          0.0949386758854567,
+          0.10252132411454333
+        ],
+        "n": 10
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.75334,
+        "sd": 0.017947961815574842,
+        "ci95": [
+          0.7405008015671307,
+          0.7661791984328693
+        ],
+        "n": 10
+      },
+      "false_reconciliation_total": 0,
+      "auto_resolved_total": 52469,
+      "false_reconciliation_ci95_pooled": [
+        0.0,
+        0.0001
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": 0.9857400000000001,
+          "sd": 0.01057788048502893,
+          "ci95": [
+            0.9781730401445022,
+            0.9933069598554979
+          ],
+          "n": 10
+        },
+        "matched_rows_wrongly_flagged_total": 25,
+        "orphan_noise_rows_total": 1611
+      },
+      "rows_total": 64149,
+      "exceptions_total": 5933
+    }
+  ],
+  "stress": [
+    {
+      "system": "naive_reference",
+      "false_reconciliation_rate": {
+        "mean": 0.45892,
+        "sd": 0.011224170347958915,
+        "ci95": [
+          0.4449833517692332,
+          0.4728566482307668
+        ],
+        "n": 5
+      },
+      "false_reconciliation_count": {
+        "mean": 2297.6,
+        "sd": 76.63745820419673,
+        "ci95": [
+          2202.442027234003,
+          2392.757972765997
+        ],
+        "n": 5
+      },
+      "exception_detection_recall": {
+        "mean": 0.3134,
+        "sd": 0.014559704667334434,
+        "ci95": [
+          0.29532173889009156,
+          0.33147826110990847
+        ],
+        "n": 5
+      },
+      "resolution_rate": {
+        "mean": 0.70492,
+        "sd": 0.006276702956170521,
+        "ci95": [
+          0.6971264439119039,
+          0.7127135560880961
+        ],
+        "n": 5
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.7211399999999999,
+        "sd": 0.0026894237300953442,
+        "ci95": [
+          0.7178006393784256,
+          0.7244793606215741
+        ],
+        "n": 5
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.27886,
+        "sd": 0.002689423730095357,
+        "ci95": [
+          0.2755206393784257,
+          0.2821993606215743
+        ],
+        "n": 5
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.26172000000000006,
+        "sd": 0.015033196599526006,
+        "ci95": [
+          0.2430538210044494,
+          0.28038617899555074
+        ],
+        "n": 5
+      },
+      "false_reconciliation_total": 11488,
+      "auto_resolved_total": 25028,
+      "false_reconciliation_ci95_pooled": [
+        0.4528,
+        0.4652
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 5
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 35505,
+      "exceptions_total": 16729
+    },
+    {
+      "system": "amount_date",
+      "false_reconciliation_rate": {
+        "mean": 0.30842,
+        "sd": 0.003652670256127692,
+        "ci95": [
+          0.30388461084565654,
+          0.3129553891543435
+        ],
+        "n": 5
+      },
+      "false_reconciliation_count": {
+        "mean": 1423.2,
+        "sd": 24.076959940989227,
+        "ci95": [
+          1393.3045056550795,
+          1453.0954943449206
+        ],
+        "n": 5
+      },
+      "exception_detection_recall": {
+        "mean": 0.65018,
+        "sd": 0.006087446098324003,
+        "ci95": [
+          0.6426214373387051,
+          0.6577385626612948
+        ],
+        "n": 5
+      },
+      "resolution_rate": {
+        "mean": 0.64978,
+        "sd": 0.004091698913654295,
+        "ci95": [
+          0.644699484767426,
+          0.654860515232574
+        ],
+        "n": 5
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.9170400000000001,
+        "sd": 0.004774201503916658,
+        "ci95": [
+          0.9111120458724165,
+          0.9229679541275837
+        ],
+        "n": 5
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.08295999999999999,
+        "sd": 0.004774201503916652,
+        "ci95": [
+          0.07703204587241642,
+          0.08888795412758356
+        ],
+        "n": 5
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.33966,
+        "sd": 0.011307210089142233,
+        "ci95": [
+          0.3256202443121857,
+          0.3536997556878143
+        ],
+        "n": 5
+      },
+      "false_reconciliation_total": 7116,
+      "auto_resolved_total": 23071,
+      "false_reconciliation_ci95_pooled": [
+        0.3025,
+        0.3144
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 5
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 35505,
+      "exceptions_total": 16729
+    },
+    {
+      "system": "strict_rules",
+      "false_reconciliation_rate": {
+        "mean": 0.22216,
+        "sd": 0.01103032184480579,
+        "ci95": [
+          0.2084640464767041,
+          0.23585595352329589
+        ],
+        "n": 5
+      },
+      "false_reconciliation_count": {
+        "mean": 962.0,
+        "sd": 53.68426212587819,
+        "ci95": [
+          895.3421844481632,
+          1028.6578155518368
+        ],
+        "n": 5
+      },
+      "exception_detection_recall": {
+        "mean": 0.71258,
+        "sd": 0.012834017297791064,
+        "ci95": [
+          0.6966444627690085,
+          0.7285155372309915
+        ],
+        "n": 5
+      },
+      "resolution_rate": {
+        "mean": 0.6096600000000001,
+        "sd": 0.004582357471869696,
+        "ci95": [
+          0.6039702517002795,
+          0.6153497482997207
+        ],
+        "n": 5
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.8967599999999999,
+        "sd": 0.004799270777941166,
+        "ci95": [
+          0.8908009182573989,
+          0.9027190817426008
+        ],
+        "n": 5
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.10324,
+        "sd": 0.004799270777941164,
+        "ci95": [
+          0.09728091825739908,
+          0.10919908174260091
+        ],
+        "n": 5
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.41136,
+        "sd": 0.013911793557985245,
+        "ci95": [
+          0.39408622678860666,
+          0.42863377321139334
+        ],
+        "n": 5
+      },
+      "false_reconciliation_total": 4810,
+      "auto_resolved_total": 21647,
+      "false_reconciliation_ci95_pooled": [
+        0.2167,
+        0.2278
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": NaN,
+          "sd": NaN,
+          "ci95": [
+            NaN,
+            NaN
+          ],
+          "n": 5
+        },
+        "matched_rows_wrongly_flagged_total": 0,
+        "orphan_noise_rows_total": 0
+      },
+      "rows_total": 35505,
+      "exceptions_total": 16729
+    },
+    {
+      "system": "controller",
+      "false_reconciliation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 5
+      },
+      "false_reconciliation_count": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 5
+      },
+      "exception_detection_recall": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "resolution_rate": {
+        "mean": 0.47422000000000003,
+        "sd": 0.006684085576950662,
+        "ci95": [
+          0.46592061157818737,
+          0.4825193884218127
+        ],
+        "n": 5
+      },
+      "straight_through_rate_on_clean": {
+        "mean": 0.8967599999999999,
+        "sd": 0.004799270777941166,
+        "ci95": [
+          0.8908009182573989,
+          0.9027190817426008
+        ],
+        "n": 5
+      },
+      "false_alarm_rate_on_clean": {
+        "mean": 0.10324,
+        "sd": 0.004799270777941164,
+        "ci95": [
+          0.09728091825739908,
+          0.10919908174260091
+        ],
+        "n": 5
+      },
+      "triage_agreement_on_exceptions": {
+        "mean": 0.93118,
+        "sd": 0.0037585901612173806,
+        "ci95": [
+          0.9265130939128136,
+          0.9358469060871865
+        ],
+        "n": 5
+      },
+      "false_reconciliation_total": 0,
+      "auto_resolved_total": 16837,
+      "false_reconciliation_ci95_pooled": [
+        0.0,
+        0.0002
+      ],
+      "bank_side": {
+        "orphan_noise_recall": {
+          "mean": 0.96242,
+          "sd": 0.018717024336149145,
+          "ci95": [
+            0.9391797447282999,
+            0.9856602552717002
+          ],
+          "n": 5
+        },
+        "matched_rows_wrongly_flagged_total": 12,
+        "orphan_noise_rows_total": 798
+      },
+      "rows_total": 35505,
+      "exceptions_total": 16729
+    }
+  ],
+  "placebo": [
+    {
+      "system": "amount_date",
+      "auto_resolved": 22811,
+      "ledger_rows": 32107
+    },
+    {
+      "system": "controller",
+      "auto_resolved": 0,
+      "ledger_rows": 32107
+    },
+    {
+      "system": "naive_reference",
+      "auto_resolved": 0,
+      "ledger_rows": 32107
+    },
+    {
+      "system": "strict_rules",
+      "auto_resolved": 0,
+      "ledger_rows": 32107
+    }
+  ],
+  "seeds": {
+    "development": [
+      1,
+      2
+    ],
+    "test_realistic": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "test_stress": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ]
+  }
+}

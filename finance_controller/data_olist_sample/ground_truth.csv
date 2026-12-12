@@ -1,0 +1,434 @@
+entity_id,case_type,true_bank_txn_id,expected_decision,notes,noise_tag,is_clean
+setl_nBEoonCrbZINl9,CLEAN_MATCH,TXN7948635885,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_TYGIAd1JmFEwvH,CLEAN_MATCH,TXN6510589090,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_yc7BFAZ8NRBGbP,CLEAN_MATCH,TXN2000921515,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_AqfxH4ZHVHecik,CLEAN_MATCH,TXN3328698151,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_rWZaPfh2co9Ahk,CLEAN_MATCH,TXN3992241600,HUMAN_REVIEW,Clean refund leg; ref_truncated,ref_truncated,True
+setl_ytut03suHJKpbp,CLEAN_MATCH,TXN7481570917,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting+rounding,ref_formatting+rounding,True
+setl_H0CyupbOzJdwih,CLEAN_MATCH,TXN0556467244,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_JUdQSvFkTc8YMq,CLEAN_MATCH,TXN7499384131,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_1VJxrgYhUH7V8i,CLEAN_MATCH,TXN5044337646,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_EUNONzNN6W0VYL,CLEAN_MATCH,TXN3421520500,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_LSqLpO01y55pqe,CLEAN_MATCH,TXN6251173727,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_JnSuK49cX1txJ4,CLEAN_MATCH,TXN5520630551,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_eqL8elfdmAcN4F,CLEAN_MATCH,TXN4137805080,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_3DiYGI0KGb89Um,CLEAN_MATCH,TXN1037543275,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_8QSmeJN1XnZFAK,CLEAN_MATCH,TXN2482439140,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_65GLKCiBiV8paA,CLEAN_MATCH,TXN6700002276,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_FTQAWESE8Sfi7o,REFUND_EXCEPTION,,EXCEPTION,Refund debit never reached the bank.,none,False
+setl_yPsF4h0gx4mGz3,CLEAN_MATCH,TXN9768177387,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_BjFGiV9nMDh3Rn,CLEAN_MATCH,TXN5563378827,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_7g5XSh5qfJSDz5,CLEAN_MATCH,TXN6128205921,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_QN7HaYiU6gbAQr,CLEAN_MATCH,TXN7668855757,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_vhFHM3UhKDmN7y,CLEAN_MATCH,TXN4447714559,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_oW57kKFAX6SRQO,CLEAN_MATCH,TXN6356492093,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_jipmXHmA2JIymM,CLEAN_MATCH,TXN1565981273,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_IPHockPIozqPyE,CLEAN_MATCH,TXN0285990604,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_y4D5I4DAKtjK0r,CLEAN_MATCH,TXN0505139703,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_fR47zhINogScFW,CLEAN_MATCH,TXN9814370378,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_Mv5NaEk3co3Gk6,CLEAN_MATCH,TXN3361162944,HUMAN_REVIEW,Clean refund leg; ref_truncated,ref_truncated,True
+setl_IXLqtLcC3oBR5R,CLEAN_MATCH,TXN8925033388,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_nSxMSsSwSQBkj9,CLEAN_MATCH,TXN1686487612,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3lyd8RcuhIFfln,CLEAN_MATCH,TXN1810235476,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_eX2H55UwCvyDbh,CLEAN_MATCH,TXN4610626183,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_p0uywd6Ragiw3i,CLEAN_MATCH,TXN5181822170,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_tWfu0q9Ou94nqY,CLEAN_MATCH,TXN6049236556,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_KdTYBQPsfUwkBZ,CLEAN_MATCH,TXN5864124431,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_fgHiyDGKK6KEsv,CLEAN_MATCH,TXN0695433737,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_sSNx0rgljght9E,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_iBHNR86mj8j8hK,CLEAN_MATCH,TXN6507265061,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_DrAO5xB75miooy,CLEAN_MATCH,TXN8508212734,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_L6o9xZthnLRgw2,CLEAN_MATCH,TXN2365530526,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_q0WHsg990BT4Hh,CLEAN_MATCH,TXN4029651666,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_bLrDBYlVcNZA0v,CLEAN_MATCH,TXN9383226951,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_NK3AIAUM6ihsMN,CLEAN_MATCH,TXN1717799069,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_tHM01kM2pL9NRt,CLEAN_MATCH,TXN4871212215,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Csp1lm4MQPb8bo,CLEAN_MATCH,TXN1905102258,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_4bJlGHkfDd03aX,CLEAN_MATCH,TXN1858996803,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3PrKV0ikQSTEx7,CLEAN_MATCH,TXN2713674846,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_kZn6P8BZLSzFqu,CLEAN_MATCH,TXN1485551972,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ddDTmKg326yfYB,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_elmCSFR1QI1RCe,CLEAN_MATCH,TXN3036906305,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_DsYKTc2HK4uCJ5,DELAYED_SETTLEMENT,TXN6933787162,HUMAN_REVIEW,Credit landed 6 business days after the 2-day window.,none,False
+setl_21kZyFXPu15Yda,CLEAN_MATCH,TXN0239974192,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_FmmZpv29ViVfXr,CLEAN_MATCH,TXN5922373270,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_M55BL2VSgGdMn2,CLEAN_MATCH,TXN3729630961,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_S3xfm5dUcX7Mu5,CLEAN_MATCH,TXN5004187862,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_QnWrqfMURssdkp,CLEAN_MATCH,TXN2732511753,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_qJrNVlPgrTnOcn,CLEAN_MATCH,TXN9384862284,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_JRh2dLgoQxQnfv,CLEAN_MATCH,TXN9012129038,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_049wrODW4SnhKX,CLEAN_MATCH,TXN9351703617,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_xkZF5w1bOPyo9I,CLEAN_MATCH,TXN7419301634,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting+rounding,ref_formatting+rounding,True
+setl_Yc64tPUCU3CX1w,CLEAN_MATCH,TXN0773179233,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_jWR5j53v780I2j,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_XImXHXRAw3lg1Q,CLEAN_MATCH,TXN6233355083,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3Ji9FAdS0GlRlv,CLEAN_MATCH,TXN2596800523,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_ns1CISnCfb8SMm,CLEAN_MATCH,TXN3872902493,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_JBwn9mC3Y8Mr1e,CLEAN_MATCH,TXN9829312828,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_9XbrMqUkrFIfRh,CLEAN_MATCH,TXN2725605478,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_mCgLXg6LjjVmXI,CLEAN_MATCH,TXN3569889111,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_RPrWJW6jL32OM3,CLEAN_MATCH,TXN8812283292,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_t0poW80Elerb0j,CLEAN_MATCH,TXN0856180282,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mwophwRnuzBCOU,CLEAN_MATCH,TXN9717411072,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_xW8x55hsqPVDdt,CLEAN_MATCH,TXN2541211427,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_bHnTkUG7eG4GA5,CLEAN_MATCH,TXN4550092564,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_EB3R7j9ueIKwXM,DUPLICATE_BANK_ENTRY,,ABSTAIN,Two identical bank credits for one ledger entry; cannot tell which is the duplicate.,none,False
+setl_Tb7uyCHxEg3438,CLEAN_MATCH,TXN2893668604,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_U4Yf4I6aQgZfuP,CLEAN_MATCH,TXN8863793516,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_1IVKT05ZnICwNG,CLEAN_MATCH,TXN6978158784,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_TeMU49lcOH4KYa,CLEAN_MATCH,TXN9377837496,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mlbjBtBFRJ863G,CLEAN_MATCH,TXN6916200313,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+rfnd_vKeooTGfKL5IW4,CLEAN_MATCH,TXN2978435925,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_WFG2bivVyjOVQo,CLEAN_MATCH,TXN2907877035,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_lg3mdF1UwOBo5x,CLEAN_MATCH,TXN4847041760,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_fgqtYAK1pfyFr8,CLEAN_MATCH,TXN1985800241,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_woHI185cuxXeWt,CLEAN_MATCH,TXN9880691725,HUMAN_REVIEW,Clean refund leg; ref_truncated,ref_truncated,True
+setl_RyVPJbIpP8I7fW,CLEAN_MATCH,TXN1013286833,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_9O11WoUYZ2SSo0,CLEAN_MATCH,TXN7021104434,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_N16v5zd4j5OOU3,CLEAN_MATCH,TXN3237077661,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_fU476CUx0ldmrl,PAYMENT_STATE_AMBIGUITY,TXN9283865723,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_F0zclZzeOxFji4,PAYMENT_STATE_AMBIGUITY,TXN9283865723,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_R6byrQlKyTbN2w,CLEAN_MATCH,TXN0486600944,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ApiRFxv41d0koD,CLEAN_MATCH,TXN0481941055,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_9kfK9HdKveLKkQ,CLEAN_MATCH,TXN9491020334,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_KjilEzUaw7TWxS,CLEAN_MATCH,TXN0129211335,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_UU3NZoNEQ4j7Mh,CLEAN_MATCH,TXN7281608086,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Hk4gs3MJHJKBUB,SETTLEMENT_VARIANCE,TXN9062531567,EXCEPTION,Bank credit differs by 259.18 unexplained by fee/tax.,none,False
+setl_Mh1xd7Z9aFB8lP,CLEAN_MATCH,TXN3942306554,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_zZHIR45ZxbHe8D,CLEAN_MATCH,TXN3472142869,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_lifcZtEJLbJxTi,CLEAN_MATCH,TXN5589943596,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_AE1d7xP2Otrw0U,CLEAN_MATCH,TXN7092095638,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_5nKnYNRMs0xx2L,CLEAN_MATCH,TXN0227097977,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_htrZbOptdyYSXz,CLEAN_MATCH,TXN7812720860,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_IK7OwFBDgGB4df,CLEAN_MATCH,TXN5935585236,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_73gK4qaNS2sHzt,CLEAN_MATCH,TXN1477523427,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_U1fPl3YLF0SGaz,CLEAN_MATCH,TXN9684086304,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_in0ymO3cev6vcA,CLEAN_MATCH,TXN7751800224,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_xIdCqJShtcr0Wh,CLEAN_MATCH,TXN0391546857,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_acQLXBT5jw0UIZ,CLEAN_MATCH,TXN2500315270,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_f0o9bPAqvSfUqA,CLEAN_MATCH,TXN6727169981,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_5vLK3GfAvGH8Gr,CLEAN_MATCH,TXN6123492668,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_dTeaK8M7oSIzKR,CLEAN_MATCH,TXN0773670516,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only+rounding,ref_in_narration_only+rounding,True
+setl_s6M9I3JF1QIEDv,CLEAN_MATCH,TXN3078753776,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_T4MfCpW5Z9Uohn,CLEAN_MATCH,TXN1063965502,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_kJHm7uLKz9OxJx,CLEAN_MATCH,TXN2804338609,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_cVhPdOEEMoQzd8,CLEAN_MATCH,TXN1612069433,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_4y34q0aBdJXRIc,CLEAN_MATCH,TXN2556589774,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only+rounding,ref_in_narration_only+rounding,True
+setl_DzKgS1FUUPqTrX,CLEAN_MATCH,TXN0806433018,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_8VIEEuk1aAuI7p,CLEAN_MATCH,TXN1774621481,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_qu9sj6LOYCWMfa,CLEAN_MATCH,TXN9009271515,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_UiXsDdjaKchy7G,MISSING_SETTLEMENT,,EXCEPTION,No bank credit exists for this settlement.,none,False
+setl_lgCluCHSTpQ34E,CLEAN_MATCH,TXN0280927343,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_gVHj5nUvTNgKOE,CLEAN_MATCH,TXN7422259869,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_KcSTZ0OunprKGS,CLEAN_MATCH,TXN7879211600,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_8g9moNcu2xwLRU,CLEAN_MATCH,TXN8019028774,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_NNDdyLJDRrFoNs,CLEAN_MATCH,TXN7805429772,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_R2ZdlcZplz7elc,CLEAN_MATCH,TXN5211145058,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mEyLS7xCDduQph,CLEAN_MATCH,TXN8271564470,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_GI4l8egaVwTKio,CLEAN_MATCH,TXN9109149133,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_RkRvQ9JxAwhdnL,CLEAN_MATCH,TXN8381136466,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_uXYdsCjJnsKJrr,CLEAN_MATCH,TXN1469394583,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_O1icNjapISvDYl,CLEAN_MATCH,TXN8492258478,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_LOUY0dz6XysmM0,CLEAN_MATCH,TXN8785796177,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_9v59AzOeYNN1Lt,CLEAN_MATCH,TXN1935990145,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_cyQB2g0AZAxdlQ,CLEAN_MATCH,TXN3635169822,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_g3mCnbWZCCNAx6,CLEAN_MATCH,TXN3883492278,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_u4i8ZY8rbZz00F,PAYMENT_STATE_AMBIGUITY,TXN1983229497,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_NsyPuEb8jewdx1,PAYMENT_STATE_AMBIGUITY,TXN1983229497,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_popycqSEEzfdvw,CLEAN_MATCH,TXN9763544733,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_8QgBF6a6GwQhlK,CLEAN_MATCH,TXN6155710517,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_1CEll0CVQ2qHBA,CLEAN_MATCH,TXN8879959599,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_GH3k2lmHJz8zQb,CLEAN_MATCH,TXN1180610069,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Mh45xogQxbwxiU,CLEAN_MATCH,TXN3011239841,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_0Z2nOpSJ4MA0Jx,CLEAN_MATCH,TXN1915561203,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mDqjUry9XxeHAa,CLEAN_MATCH,TXN6610630651,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_WY8UJrlcUpEfYW,CLEAN_MATCH,TXN4088421283,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_UnJ8Qr5wsgXGyI,CLEAN_MATCH,TXN9081668980,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_D6BqD03XILnVzb,CLEAN_MATCH,TXN8980840388,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_nCOpq8E58tOGxz,CLEAN_MATCH,TXN9050113823,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_bGeM4aEtZ1kupb,CLEAN_MATCH,TXN4633189756,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent+rounding,ref_absent+rounding,True
+setl_y9RsAwBBfKsseP,CLEAN_MATCH,TXN1895079550,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_zqQPhnTDiIFvrU,CLEAN_MATCH,TXN2312632736,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_QvC9UxfH6QVW64,CLEAN_MATCH,TXN1099425803,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_uZah7pQTxTTOQi,CLEAN_MATCH,TXN7396000751,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_KjJyu8Q3JFoeUt,CLEAN_MATCH,TXN6295926454,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_0mOViWCZKCmyfw,CLEAN_MATCH,TXN4832089877,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_FNUzXOQ9XgXx1i,CLEAN_MATCH,TXN5674916620,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Yz7exBHAg2RaSH,SETTLEMENT_VARIANCE,TXN6843542664,HUMAN_REVIEW,Bank credit differs by 7.42 unexplained by fee/tax.,none,False
+setl_hXW1uiMP3KJd22,CLEAN_MATCH,TXN8219469603,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+rfnd_aYLcLLyoE4BbUO,REFUND_EXCEPTION,,EXCEPTION,Refund debit never reached the bank.,none,False
+setl_teE7oToYRhuLiq,CLEAN_MATCH,TXN7260769377,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_b62kFzvlWEuf6L,CLEAN_MATCH,TXN9846683280,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_zD6W8OeM9a7QIQ,DUPLICATE_BANK_ENTRY,,ABSTAIN,Two identical bank credits for one ledger entry; cannot tell which is the duplicate.,none,False
+setl_aZYFskpCNYVFj2,CLEAN_MATCH,TXN3996078115,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_JciKZb6XeOGxUT,CLEAN_MATCH,TXN0208780602,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_CUwulJgPKWwsup,CLEAN_MATCH,TXN3861244846,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_6CXWfCU6xUsuOT,CLEAN_MATCH,TXN6921084339,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_xqi2Da2XlZeavV,CLEAN_MATCH,TXN4627420448,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_WtLp18GI70RJyZ,CLEAN_MATCH,TXN1300021593,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_YVykWX9HasMWOV,CLEAN_MATCH,TXN4800200189,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_bzHOkvUHc1QbeO,CLEAN_MATCH,TXN6110758001,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_aZSHmrjlIte0Fo,CLEAN_MATCH,TXN8939310410,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_tv5biguPpK0iL2,CLEAN_MATCH,TXN9897063383,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_OS5clwWWjmYmOo,CLEAN_MATCH,TXN1942449186,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_UUExSscxMCvLhW,MISSING_SETTLEMENT,,EXCEPTION,No bank credit exists for this settlement.,none,False
+setl_wDUflW0RGIbzVq,CLEAN_MATCH,TXN5738249849,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_9Ghg5VY7krY4f2,CLEAN_MATCH,TXN2173700917,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ecYzsGWnNGMFWV,CLEAN_MATCH,TXN1168164664,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_WFZnsW1SNVDG9N,CLEAN_MATCH,TXN2316445737,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_v1bN67UV14dqyl,CLEAN_MATCH,TXN2136322688,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_v23z4Xo7X0Uni4,CLEAN_MATCH,TXN6170520453,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_muq2XHpTUvSp0Q,CLEAN_MATCH,TXN2327052575,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_StE8evZeM3h208,CLEAN_MATCH,TXN6649860324,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_MDOaVEJZMJCdUQ,CLEAN_MATCH,TXN3043404544,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_FnLJ6bNFPonilJ,PAYMENT_STATE_AMBIGUITY,TXN5796692870,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_lkPARPLmmZb7X0,PAYMENT_STATE_AMBIGUITY,TXN5796692870,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_ksRGS3fVELZG1D,CLEAN_MATCH,TXN7734226548,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_DBccrMmg5J9FHf,CLEAN_MATCH,TXN7561756606,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_xkMxJSUUj5dykD,CLEAN_MATCH,TXN1896925099,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_iucOJxhpS7LgKk,CLEAN_MATCH,TXN5585615391,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_5QrMdz4rzGbr6d,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_Fk89VHLJpxRrwR,CLEAN_MATCH,TXN6455588170,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_lxi08HuM398hRk,CLEAN_MATCH,TXN5989728795,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_YlmPrlDrLTNsVJ,CLEAN_MATCH,TXN1333882997,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_25wvhbxpsCNO29,CLEAN_MATCH,TXN0729894716,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_INkluZb62fsiux,CLEAN_MATCH,TXN3078494726,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_nsAuF4n0JvjqFE,CLEAN_MATCH,TXN9694661585,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_KIonCDudA8gt2x,CLEAN_MATCH,TXN2290003578,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ZunXoJc777htpG,CLEAN_MATCH,TXN8585534139,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_qDfloNieFi1j2Y,CLEAN_MATCH,TXN5457824869,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_BALHLgKxC7ZcFt,CLEAN_MATCH,TXN5297159147,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_goeGWp0ipNRWp2,CLEAN_MATCH,TXN0963763605,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_4s4C8By10NbspY,CLEAN_MATCH,TXN5350942537,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_msjIO3BCOzF5vW,REFUND_EXCEPTION,TXN6653977570,HUMAN_REVIEW,Debit exists with right amount/date but a different reference.,none,False
+setl_V909lkNDWFMey0,CLEAN_MATCH,TXN8207488374,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_LrdqsoTuUfV31M,CLEAN_MATCH,TXN4063345764,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ybJO9Xw4HChDsq,CLEAN_MATCH,TXN3051237092,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Q9RNQ5rWzIs9GV,CLEAN_MATCH,TXN7006632757,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_OtGJv5BqvTjRJ8,CLEAN_MATCH,TXN6512568443,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_LdHknTONxjoAC0,CLEAN_MATCH,TXN1651543871,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_1H3ZBVKGKyFjI2,CLEAN_MATCH,TXN7656057817,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mAl10bCIQ8mvBt,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_VwKbXoPrZSaadB,CLEAN_MATCH,TXN1105869897,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_rZ2v6r2s9T8xR0,CLEAN_MATCH,TXN0604624968,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_pIMtWLK4cnvidF,CLEAN_MATCH,TXN3807077219,HUMAN_REVIEW,Clean refund leg; ref_truncated,ref_truncated,True
+setl_N7P0JVx3tZwc2H,CLEAN_MATCH,TXN6524837825,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_L7TbyyPXcXQ6AK,CLEAN_MATCH,TXN3933623408,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_VhI6wkJgPPcBuG,CLEAN_MATCH,TXN3653504090,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_W0sThFjC9vDMoS,CLEAN_MATCH,TXN6415370854,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_eMiDrrZKMFlsSa,CLEAN_MATCH,TXN1347205145,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ZVGF2gOkXqMLAR,CLEAN_MATCH,TXN2531703282,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_osgEEmAnJ5oZcK,CLEAN_MATCH,TXN7715782055,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Vflehrh19lSFxr,CLEAN_MATCH,TXN0152141165,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_kG5bGyWlGrz5w4,SETTLEMENT_VARIANCE,TXN4340637727,HUMAN_REVIEW,Bank credit differs by 23.35 unexplained by fee/tax.,none,False
+setl_onx9gZlleZcz3N,CLEAN_MATCH,TXN4493248651,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Fsy0vK8VQ2YieN,PAYMENT_STATE_AMBIGUITY,TXN5897715005,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_A7CHB7fXan5uIY,PAYMENT_STATE_AMBIGUITY,TXN5897715005,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_r2v8UcDzR1D21X,CLEAN_MATCH,TXN5616330366,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Dz37Im9o1ylIUN,CLEAN_MATCH,TXN2059727190,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_zDU3z5MrWnd9ck,CLEAN_MATCH,TXN4362655439,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_fnHTxXIjdeO3qB,CLEAN_MATCH,TXN2929072529,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_PaZydCB945jbgU,CLEAN_MATCH,TXN2376606227,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_e1u2j2QEhXCl24,CLEAN_MATCH,TXN4413398974,AUTO_RESOLVE,Clean refund leg; ref_formatting,ref_formatting,True
+setl_2U6Lv1ukkEC40b,CLEAN_MATCH,TXN4448691542,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_QQr46fJrl7Lcln,PAYMENT_STATE_AMBIGUITY,TXN1294963437,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_bHHKoKcgtDAniX,PAYMENT_STATE_AMBIGUITY,TXN1294963437,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_ev11EWXO1oG1fc,CLEAN_MATCH,TXN2935781286,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_ecMhEhsArS39Si,REFUND_EXCEPTION,TXN0130680529,EXCEPTION,Debit reference matches but the amount is short beyond tolerance.,none,False
+setl_nZGG9wTVIbWHZY,CLEAN_MATCH,TXN8348233144,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_U5pCXQxij8QqRP,CLEAN_MATCH,TXN5018504557,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3FZJAp8cAdxbGQ,CLEAN_MATCH,TXN2271395605,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting+rounding,ref_formatting+rounding,True
+setl_cxA8ukXKmufEbf,CLEAN_MATCH,TXN6913630224,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_gSbGnEFzlo6ljc,CLEAN_MATCH,TXN6794885232,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_lGeGsC14PSIPBF,REFUND_EXCEPTION,,EXCEPTION,Refund debit never reached the bank.,none,False
+setl_VkLG4b9SExFsYh,CLEAN_MATCH,TXN9652533393,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_JhQOiTm5hi6egG,CLEAN_MATCH,TXN6246895738,AUTO_RESOLVE,Clean refund leg; ref_formatting,ref_formatting,True
+setl_RLpC9R0lKXZg5m,CLEAN_MATCH,TXN1905555528,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_vQ4v7DIjMBKA2p,CLEAN_MATCH,TXN1156688335,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_OFsDWQjB4x7Kqh,CLEAN_MATCH,TXN5139831796,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_ZGeEBHz0Y75Aca,CLEAN_MATCH,TXN6874165554,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_zWe2H3DKIyeCPQ,CLEAN_MATCH,TXN8423375905,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ziF34ibhSDZK6C,CLEAN_MATCH,TXN5681011490,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_zh4viiWTYrv9PN,CLEAN_MATCH,TXN8315903966,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_6HJqOyBaQ5Dsun,CLEAN_MATCH,TXN5170047435,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_261MFMeuIqNK8o,CLEAN_MATCH,TXN5965223710,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_AdYquqTfwkHbwh,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_lgApuoGYpMMQm1,CLEAN_MATCH,TXN0961336695,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_djxLBtfKTUzTk8,CLEAN_MATCH,TXN3995491117,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_EwcE2Bl6bw7hwT,MISSING_SETTLEMENT,,EXCEPTION,No bank credit exists for this settlement.,none,False
+setl_a3BAnVFKp3jXjv,CLEAN_MATCH,TXN7697051492,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_yfvpyc3UdgfVAJ,CLEAN_MATCH,TXN2712627913,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_EgeXpUtoZYNRBt,CLEAN_MATCH,TXN2992100198,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_Ae4YSGLsg1WJMx,CLEAN_MATCH,TXN6534052281,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_kFzpNAXXOOqDg4,CLEAN_MATCH,TXN7225349593,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_yqUNzEyg1MBGu7,CLEAN_MATCH,TXN0587842791,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_BIQ3YyDaDC9JAg,CLEAN_MATCH,TXN1800472461,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_LefmG42kyuEQU0,CLEAN_MATCH,TXN4442210341,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_BKBZ7VWBi1ElOe,CLEAN_MATCH,TXN1424233677,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Pw9hl6CrqqTseb,CLEAN_MATCH,TXN8317938215,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_DbmfioYGvijFKo,CLEAN_MATCH,TXN7253001845,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_66NiFs3RjbMh3w,CLEAN_MATCH,TXN9314327730,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_DtAz2noZARs7zq,CLEAN_MATCH,TXN4230453639,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_XDgaUkbTVw5oOO,CLEAN_MATCH,TXN8367625050,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_DS4cECoxnQ0HXc,CLEAN_MATCH,TXN4233685076,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_0KSbEQ6ge3DoZA,CLEAN_MATCH,TXN4049946111,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_mlnvmzXTXzWnXf,SETTLEMENT_VARIANCE,TXN9497472628,HUMAN_REVIEW,Bank credit differs by 12.50 unexplained by fee/tax.,none,False
+setl_UCmqUjwzaM4AB4,CLEAN_MATCH,TXN0275769689,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_f2qjauUH1Zl4U4,CLEAN_MATCH,TXN1543056285,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_3zmCucBTMQfdqf,CLEAN_MATCH,TXN0014766159,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_gtdiUTHdz64jyF,CLEAN_MATCH,TXN7745032001,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ffGqu34vMMAaEe,CLEAN_MATCH,TXN9827426331,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_wcLtcxARagh2Ix,CLEAN_MATCH,TXN5247037133,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_x4o6HRIolxf7NE,CLEAN_MATCH,TXN5085475771,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_rxbOO4jSHcgDbR,CLEAN_MATCH,TXN8178707604,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_3MzCixX1OfXnMi,CLEAN_MATCH,TXN9686335068,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_cj9c2u741ko9t5,CLEAN_MATCH,TXN2423135302,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_OCgATgXKt5po8c,CLEAN_MATCH,TXN9603373587,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_cFv4wupAhGa54r,CLEAN_MATCH,TXN9929557385,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_0N1E8Kxv0gJcnz,CLEAN_MATCH,TXN0022263082,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_qXGFFf5TdwLb3p,CLEAN_MATCH,TXN5779816114,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_CqC2plTOEfL7zM,CLEAN_MATCH,TXN6573432936,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_UUfGiI9nxeiOME,CLEAN_MATCH,TXN7335152746,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_C7JwuqRvHmyVWI,CLEAN_MATCH,TXN8503326607,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_zW12JL3ysOxLMO,CLEAN_MATCH,TXN9100185200,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_tubNLnCBZn4OTd,CLEAN_MATCH,TXN7938587517,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_7pxPsD0YN9nfr8,CLEAN_MATCH,TXN0064529796,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_J1LcleoIEUYmfi,CLEAN_MATCH,TXN0628146359,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_fqk91Mgf1eg9dc,CLEAN_MATCH,TXN8887426013,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_7i7IBXOVENhwQk,CLEAN_MATCH,TXN6223220150,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_0ehGTBWxelv481,CLEAN_MATCH,TXN9699898542,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting+rounding,ref_formatting+rounding,True
+setl_ZL0egT23fNJJ3y,PAYMENT_STATE_AMBIGUITY,TXN0633776161,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_KU9WvUxvhFWTdK,PAYMENT_STATE_AMBIGUITY,TXN0633776161,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_2pSJ17DuKK2MA2,CLEAN_MATCH,TXN5610053936,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_wUgJM21sWv4RNr,CLEAN_MATCH,TXN9835147382,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_kHcNUyRiNx8M5L,CLEAN_MATCH,TXN5568839925,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_OP4EamBCUZYYBC,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_roSikYvGd59ZGu,CLEAN_MATCH,TXN8309715286,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_AoFoMxkss320Oi,CLEAN_MATCH,TXN6756585714,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_6I7Dp2CrS1wHoJ,CLEAN_MATCH,TXN9056796537,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_uVHaHX409a2MpQ,CLEAN_MATCH,TXN6493027599,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_2TxYNl6FHrFAtp,CLEAN_MATCH,TXN4654558163,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_yfM1YjSccuo40h,CLEAN_MATCH,TXN8933611780,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_BeK2ouhwx5RSBa,CLEAN_MATCH,TXN5954663677,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_yg9CEJ4f726Nmz,CLEAN_MATCH,TXN7055975698,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_JlUqMwQtn5oLsI,CLEAN_MATCH,TXN1372029527,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3hXb5zbRN2i5Cs,CLEAN_MATCH,TXN5696447026,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_u1QOxqFZJslHdg,CLEAN_MATCH,TXN0634557376,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_VeXDh95P6855lW,CLEAN_MATCH,TXN2647911683,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_h9XOO6AoLQNmtZ,CLEAN_MATCH,TXN4136299034,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Zqc1aLn6pdP0uh,CLEAN_MATCH,TXN8051506443,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+rfnd_MH0WIwAp19U8s2,REFUND_EXCEPTION,,EXCEPTION,Refund debit never reached the bank.,none,False
+setl_lquho9nQquIBxp,CLEAN_MATCH,TXN3337551335,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_XRmaUUcXTUnCV4,CLEAN_MATCH,TXN7055234457,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+rfnd_T3qWT5l3uvq9Nr,CLEAN_MATCH,TXN4008596628,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_wL33PGCSb8loiN,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_vVPmEH596ZTBiF,CLEAN_MATCH,TXN9900982523,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Lts7KRUeRJfoFL,CLEAN_MATCH,TXN6331844485,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_aLBJCKsAjNziCf,CLEAN_MATCH,TXN2525762392,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_TcI4lkkaSJCAqC,CLEAN_MATCH,TXN9347393184,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_h2hvOJRt8DJwVl,CLEAN_MATCH,TXN7380515818,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_iWAUQ1LZovIHov,CLEAN_MATCH,TXN4334099428,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_H1ePbWv7442prw,CLEAN_MATCH,TXN1672564483,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_iK8vXbZhuvs06j,CLEAN_MATCH,TXN7271933949,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_BDcRz2WVNQN51o,CLEAN_MATCH,TXN0591737902,HUMAN_REVIEW,Clean settlement; reference evidence: ref_absent,ref_absent,True
+setl_S9FLMh67y5wRbi,CLEAN_MATCH,TXN1615008097,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_mbLjapegWrIuA0,CLEAN_MATCH,TXN4656840714,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_1vfea11vwZgVgY,CLEAN_MATCH,TXN0178248589,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_AzyFWCpOitxNeo,CLEAN_MATCH,TXN7594276164,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_YUAfD1XWoibOzh,CLEAN_MATCH,TXN6755205255,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_IMiQNdEZp61NFI,CLEAN_MATCH,TXN7466993672,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_Uz4eT4kI0g2C2K,CLEAN_MATCH,TXN8676581818,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_wnTTjLBdUOYRtQ,CLEAN_MATCH,TXN9099118184,AUTO_RESOLVE,Clean refund leg; ref_in_narration_only,ref_in_narration_only,True
+setl_ywNB83QbWvHni5,CLEAN_MATCH,TXN9184568716,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_yPGXXY46NLnkmg,CLEAN_MATCH,TXN4886834544,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_hcSaJ4eh49Q22w,CLEAN_MATCH,TXN2545298536,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_OU5TzKLXHpL6LD,CLEAN_MATCH,TXN0589510145,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_UMjCeXMXXWaVLB,CLEAN_MATCH,TXN7543876300,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_X7Dae7CJWXXpg9,CLEAN_MATCH,TXN5768215698,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_yIukQyRsQKO3UY,CLEAN_MATCH,TXN2565320779,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_MnfQmcfIj3znVc,CLEAN_MATCH,TXN3349980511,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Hqpe1hhH0gPGqq,CLEAN_MATCH,TXN8250271072,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_20iTnAYva2V6D5,CLEAN_MATCH,TXN1876605071,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_fNUOIo8ljDHpU4,CLEAN_MATCH,TXN7269616145,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_u6Pf57n9tPIaiR,CLEAN_MATCH,TXN6113829000,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_qxz5ETCKyjtJbU,CLEAN_MATCH,TXN1677198865,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_hTgCHNtsdISVQS,CLEAN_MATCH,TXN5430643916,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_4Z6LorsLC9pMuG,CLEAN_MATCH,TXN1227479433,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_ZcR76yBuApdPIN,CLEAN_MATCH,TXN8711555663,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_V6WQj8GtGIAZUs,CLEAN_MATCH,TXN9703438663,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_M88bMYWhrDGpIv,CLEAN_MATCH,TXN6005310719,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_ozF679SXV3bpeQ,CLEAN_MATCH,TXN9825665156,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_TirbTt1dVwLTUG,CLEAN_MATCH,TXN1074065272,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_kcoH8rHj1yerYU,CLEAN_MATCH,TXN5650777458,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_USzv6ymsxzcl9d,CLEAN_MATCH,TXN4287115732,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_kEbzAQCr4Nx4bJ,MISSING_SETTLEMENT_LOOKALIKE,,EXCEPTION,True credit is missing; an unrelated credit with the same amount/date is a trap.,none,False
+setl_qmyPcgAktaeH4c,CLEAN_MATCH,TXN0837988712,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_hllvYSNxhOl7IR,CLEAN_MATCH,TXN8876910381,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_d0nNnK77cw9xwP,CLEAN_MATCH,TXN5225115672,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3FyTbLfv81w3pr,CLEAN_MATCH,TXN0491591402,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_YtFlD25pjP2rOL,CLEAN_MATCH,TXN1778794960,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_dbsl9djrvuOUrz,CLEAN_MATCH,TXN0160840475,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_U3BaauKrAhwGZm,REFUND_EXCEPTION,TXN7742630797,HUMAN_REVIEW,Debit exists with right amount/date but a different reference.,none,False
+setl_9kn4r3hx2MDzPb,CLEAN_MATCH,TXN9823650939,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_WIEyr6fXzIffnX,CLEAN_MATCH,TXN5558995638,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_UVtTxbyTFWj4mW,CLEAN_MATCH,TXN1827222731,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_LBAxsLKFlxBeoy,CLEAN_MATCH,TXN3688559924,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_NqkHuLk6IKxDH5,CLEAN_MATCH,TXN2730477478,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_4kl82VqtTOn06z,CLEAN_MATCH,TXN6688588057,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_2XJlHglZd6cKj7,CLEAN_MATCH,TXN1516540025,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_DbG5c7HD9ng9L8,CLEAN_MATCH,TXN5361532915,HUMAN_REVIEW,Clean settlement; reference evidence: ref_typo,ref_typo,True
+setl_7Fc1ISnCibWWL9,CLEAN_MATCH,TXN0647415419,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_7Y5VSxVW9VDfFI,CLEAN_MATCH,TXN6480986645,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_1p1MFWufztwzSo,DUPLICATE_BANK_ENTRY,,ABSTAIN,Two identical bank credits for one ledger entry; cannot tell which is the duplicate.,none,False
+setl_6Vtxa1diDYPWWa,CLEAN_MATCH,TXN7807917805,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_0EwvEpNCuNIRz2,CLEAN_MATCH,TXN1002308770,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_5CG3yoBFFtWDjA,CLEAN_MATCH,TXN5636374682,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_QR0hUca0O0mkAx,PAYMENT_STATE_AMBIGUITY,TXN4992894185,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_VPsrW5KlLcZrwc,PAYMENT_STATE_AMBIGUITY,TXN4992894185,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_z0cbtCDz91DfOA,CLEAN_MATCH,TXN9360470014,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_s016afdf3iIofj,CLEAN_MATCH,TXN9232002196,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_N6ehZqgRwQaAtT,CLEAN_MATCH,TXN6146808344,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_tKHgWj7f4to70y,CLEAN_MATCH,TXN9120004008,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_wbUORNEsdQjRQU,CLEAN_MATCH,TXN9697188779,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_nCE0oxmbXSDxwx,MISSING_SETTLEMENT,,EXCEPTION,No bank credit exists for this settlement.,none,False
+setl_1VDHALCX1OVI9f,CLEAN_MATCH,TXN2506089964,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_vPsQICpeKNZejY,CLEAN_MATCH,TXN3665820000,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_lQdIaapsXku414,CLEAN_MATCH,TXN8955190768,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_cLf8V1UHAiwaAL,CLEAN_MATCH,TXN0892976591,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_n7UFOOmQz0QCPo,CLEAN_MATCH,TXN0355723556,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_dpqfRJyfZjunQO,CLEAN_MATCH,TXN2276771305,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_5bwtDU6hE2h72t,CLEAN_MATCH,TXN4781590276,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_t3NIB4ck68Yokp,CLEAN_MATCH,TXN5586363449,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_4uuRNaNdU5xJNn,CLEAN_MATCH,TXN1518077266,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_XpxZoyHTA6ZxGc,CLEAN_MATCH,TXN0100880660,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_bpDpslVLhB1eSm,CLEAN_MATCH,TXN4378445345,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_be5WSftONc80k8,CLEAN_MATCH,TXN7063861812,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_XDJ3yERwdYVC97,CLEAN_MATCH,TXN3893586954,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_14vHpi603jjuLs,CLEAN_MATCH,TXN6364179016,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_jSrD5IBpTd2YZI,CLEAN_MATCH,TXN3535235317,AUTO_RESOLVE,Clean settlement; reference evidence: ref_in_narration_only,ref_in_narration_only,True
+setl_zczTlIqwKOrISQ,CLEAN_MATCH,TXN3947979981,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_wyYg8PliUSXPIc,CLEAN_MATCH,TXN9909422189,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_ODsHZJgAI2FRws,CLEAN_MATCH,TXN7296655672,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_RSu354q9qs4shC,CLEAN_MATCH,TXN8415594043,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+rfnd_kDCBszAvu0TfUU,CLEAN_MATCH,TXN9441018387,AUTO_RESOLVE,Clean refund leg; none,none,True
+setl_LpqKtxGpWN2RP1,CLEAN_MATCH,TXN8236148637,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_TYGbkhisZS9FoD,CLEAN_MATCH,TXN1536761772,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_JP1QVAW90ST9wV,CLEAN_MATCH,TXN2314869041,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_JzFRpHmzDJvVKF,CLEAN_MATCH,TXN5233276204,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_bx4AA3BEEQU1W2,CLEAN_MATCH,TXN4429218021,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_xjQArCGMix9Iox,CLEAN_MATCH,TXN0938824086,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_M1iOi5ZtYA0bq4,CLEAN_MATCH,TXN7204084317,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_A6iZhtnOXRs0pU,CLEAN_MATCH,TXN2103464877,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_l7x2IDS9IYqT5L,CLEAN_MATCH,TXN2009093102,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_IbU1o67pb75fKa,CLEAN_MATCH,TXN5425599936,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_REIv2Txv6i2d2s,CLEAN_MATCH,TXN7110245326,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_l7vNV4E6oCCVao,CLEAN_MATCH,TXN3829273240,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_P2bKQ7KgsH9Xx0,CLEAN_MATCH,TXN4496361053,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_3FvJCarcaIQoiB,CLEAN_MATCH,TXN3850694214,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_wknIQb5LTRX5wh,CLEAN_MATCH,TXN6385475881,AUTO_RESOLVE,Clean settlement; reference evidence: rounding,rounding,True
+setl_paJnvonwJU8kOf,CLEAN_MATCH,TXN9799222181,HUMAN_REVIEW,Clean settlement; reference evidence: ref_truncated,ref_truncated,True
+setl_5zl3jR4Rxn1Nha,PAYMENT_STATE_AMBIGUITY,TXN6076926983,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_fgHbnSaLg9qJck,PAYMENT_STATE_AMBIGUITY,TXN6076926983,ABSTAIN,Two ledger entries share one bank reference; only one credit exists.,none,False
+setl_mie6wJAPvIBQqU,CLEAN_MATCH,TXN3968786290,AUTO_RESOLVE,Clean settlement; reference evidence: none,none,True
+setl_Otsod3NwqZ5poF,CLEAN_MATCH,TXN1221641092,AUTO_RESOLVE,Clean settlement; reference evidence: ref_formatting,ref_formatting,True
+setl_KilKq15FwL2zmL,MISSING_SETTLEMENT,,EXCEPTION,No bank credit exists for this settlement.,none,False

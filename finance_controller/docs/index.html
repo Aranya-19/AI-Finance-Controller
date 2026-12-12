@@ -1,0 +1,189 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Finance Controller - case study</title><style>body{font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.2rem;color:#1d2330}
+h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2.2rem;border-bottom:1px solid #e3e6ec;padding-bottom:.3rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}th,td{border:1px solid #d9dde5;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f3f5f9}code{background:#f3f5f9;padding:.1rem .3rem;border-radius:4px;font-size:.88em}
+pre{background:#f3f5f9;padding:1rem;border-radius:6px;overflow:auto}pre code{background:none;padding:0}img{max-width:100%}
+@media print{body{max-width:none;margin:0;font-size:11.5px}img{max-height:300px}tr,img{break-inside:avoid}}</style></head><body><h1>AI Finance Controller: payment reconciliation that knows when <em>not</em> to decide</h1>
+<p>An agentic reconciliation engine for a Razorpay-style payments flow. It matches an internal ledger to the bank statement and <strong>auto-resolves only when the evidence supports it</strong>. Everything else is routed to <code>HUMAN_REVIEW</code>, <code>ABSTAIN</code> or <code>EXCEPTION</code>, with an explanation grounded in the underlying records.</p>
+<p>Built for the Razorpay Buildthon, then stress-tested on <strong>~100k real e-commerce payments</strong> (Olist, Kaggle) against three baseline systems on held-out data.</p>
+<h2>Headline result</h2>
+<p>Ten held-out datasets, about 64,000 ledger rows, built from real payment amounts and timestamps:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Wrongly auto-resolved</th>
+<th>Problems caught</th>
+<th>Clean rows straight-through</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact-reference join</td>
+<td>6.7%</td>
+<td>48.6%</td>
+<td>72.6%</td>
+</tr>
+<tr>
+<td>Amount + date match</td>
+<td>11.7%</td>
+<td>48.7%</td>
+<td>95.8%</td>
+</tr>
+<tr>
+<td>Strict rules engine</td>
+<td>2.7%</td>
+<td>75.7%</td>
+<td>90.1%</td>
+</tr>
+<tr>
+<td><strong>AI Finance Controller</strong></td>
+<td><strong>0 of 52,469 auto-resolved</strong> (95% upper bound 0.01%)</td>
+<td><strong>100%</strong></td>
+<td>90.1%</td>
+</tr>
+</tbody>
+</table>
+<p>On a 50%-problem stress mix the baselines wrongly resolve 22-46% of rows. The controller still resolves 0.
+Against an unrelated bank statement (placebo test) the controller auto-resolves <strong>0 of 32,107</strong> rows; amount+date matching "reconciles" 22,811 of them.</p>
+<p><strong>What this does and does not show.</strong> The safety result comes from contention and duplicate handling: refusing to auto-resolve when two ledger rows claim one bank row, or when a lookalike credit exists. The controller does <strong>not</strong> beat the strict rules engine on straight-through rate (both about 90%). Its edge is safety and triage, not coverage.</p>
+<p><img alt="overview" src="figures/benchmark_overview.png" /></p>
+<p>Full tables with confidence intervals: <a href="https://github.com/Aranya-19/Razorpay-Buildthon--AI-Finance-Controller/blob/main/finance_controller/results/benchmark_summary.md"><code>results/benchmark_summary.md</code></a>.</p>
+<h2>Real data vs simulated data</h2>
+<p>No public dataset contains a payment gateway's ledger matched to a bank statement, so the benchmark is a hybrid. This is stated up front because it limits what the numbers mean.</p>
+<table>
+<thead>
+<tr>
+<th>Real (from Olist)</th>
+<th>Simulated (by this repo)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Payment amounts and their distribution</td>
+<td>Internal ledger (2% MDR + 18% GST, T+2 business-day settlement)</td>
+</tr>
+<tr>
+<td>Approval timestamps</td>
+<td>Bank statement and bank references</td>
+</tr>
+<tr>
+<td>Payment type and instalment counts</td>
+<td>Injected problems: variance, missing or delayed settlement, refunds, duplicates, lookalike credits</td>
+</tr>
+<tr>
+<td>Amount collisions between unrelated payments</td>
+<td>Reference noise: formatting, truncation, typos, missing references</td>
+</tr>
+</tbody>
+</table>
+<p>Notes:
+- Olist is Brazilian (BRL). Amounts are used <strong>as-is and treated as INR</strong>, with no FX conversion.
+- Method mapping: <code>credit_card</code> → CARD (EMI if instalments &gt; 1), <code>debit_card</code> → CARD, <code>boleto</code> → NETBANKING, <code>voucher</code> → WALLET. Olist has no UPI.
+- The noise model is the author's own. Perfect safety partly reflects how the simulation is designed, so treat 0% as "held up against everything I thought to inject", not "will hold in production".
+- Settlements are one bank credit per payment. Real gateways batch and net many payments into one credit. <strong>That is not modelled and is the biggest gap to production.</strong></p>
+<p>Dataset: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Olist Brazilian E-Commerce</a>, CC BY-NC-SA 4.0 (non-commercial, share-alike). The raw CSVs are <strong>not committed</strong>; <code>download_data.py</code> fetches them from a public GitHub mirror (Kaggle and Hugging Face were not reachable from the build environment). Attribution: Olist, and André Sionek for publishing the dataset.</p>
+<h2>How the controller decides</h2>
+<p>Candidate bank rows are found through hash indexes (exact reference, truncated reference, typo-tolerant thirds, amount buckets). Each candidate is scored:</p>
+<p><code>confidence = 100 × (0.5 × reference + 0.35 × amount + 0.15 × date)</code></p>
+<p>Reference evidence is exact (1.0) or partial (0.8: truncated, or a 1-character typo or swap). Dates are compared in business days.</p>
+<p>Decisions:
+- <strong>AUTO_RESOLVE</strong>: strong, unique, uncontested evidence.
+- <strong>HUMAN_REVIEW</strong>: plausible match with something off (variance, partial reference, delay, refund).
+- <strong>ABSTAIN</strong>: ambiguous (duplicates, two entities contending for one bank row). Refuses to guess.
+- <strong>EXCEPTION</strong>: nothing credible in the bank statement (missing settlement, missing refund).</p>
+<p>Contention is resolved globally: a weak claim loses to a clearly stronger one, comparable claims go to ABSTAIN. Bank rows that no ledger entry points at are reported separately (unknown credits, duplicate credits).</p>
+<p><code>agent_explain.py</code> writes the human-readable explanation per case from the evidence only. Without <code>ANTHROPIC_API_KEY</code> it uses a deterministic offline responder.</p>
+<h2>Evaluation design</h2>
+<ul>
+<li><strong>Hidden ground truth.</strong> Only <code>evaluate.py</code> and <code>benchmark.py</code> read it. <code>tests/test_no_leakage.py</code> checks (via the AST) that the matcher never touches it.</li>
+<li><strong>Strict grading.</strong> An auto-resolve counts as correct only if the entity is clean <strong>and</strong> the matched bank transaction id is the true one.</li>
+<li><strong>Seed hygiene.</strong> Seeds 1-2 were used while developing. Reported results use held-out seeds: 101-110 (realistic, ~9% problems), 201-205 (stress, 50% problems), 301-303 (sweeps). Each seed draws a different random sample of real payments.</li>
+<li><strong>Intervals.</strong> Mean with 95% t-interval across seeds, plus pooled Wilson intervals for rates.</li>
+<li><strong>Baselines</strong> (<code>baselines.py</code>): exact-reference join, amount+date greedy match, a strict rules engine, and the controller.</li>
+<li><strong>Placebo test.</strong> Ledger vs an unrelated bank statement; correct answer is to resolve nothing.</li>
+</ul>
+<p><img alt="sweeps" src="figures/benchmark_sweeps.png" /></p>
+<p><strong>Sweeps.</strong>
+- <em>Reference noise 0× to 5×.</em> The controller's false-reconciliation stays at 0. Its straight-through falls 100% → 90% (1×) → 55% (5×) because it escalates instead of guessing. Amount+date keeps ~95% straight-through but is wrong ~11% of the time at every noise level.
+- <em>Scale 500 to 7,500 payments.</em> Straight-through is flat at ~90%.</p>
+<p><strong>Bank-side check.</strong> 98.6% (95% CI 97.8-99.3) of 1,611 unrelated bank rows are flagged as unmatched. 25 genuinely matched bank rows were flagged across 10 datasets, all of them payments whose bank row carried no reference at all.</p>
+<h2>What broke when it met real data</h2>
+<p>Built first on a 100-order synthetic set where it scored 100%. Real amounts exposed four problems:
+1. <strong>Junk candidates.</strong> The ±₹2 amount tolerance suited synthetic data but produced ~10 spurious candidates per row on real amounts of ₹40-150, causing abstentions on truly missing settlements. Tightened to ₹0.02.
+2. <strong>Hostage matches.</strong> A weak amount/date claim from an unrelated ledger row made a correct reference-anchored match look "contended" and abstain (~135 clean rows). Fixed with margin-based contention resolution.
+3. <strong>Bank-side blind spot.</strong> The original only graded ledger rows; unknown bank credits went unseen. Added orphan detection and grading.
+4. <strong>Partial references.</strong> Truncated or typo'd references were either ignored or over-trusted. Added a <code>REFERENCE_MISMATCH</code> class that always goes to a human.</p>
+<p>Regression guard: on the original 117-row synthetic set the new matcher reproduces the old decisions exactly in calendar-day mode (<code>FC_BUSINESS_DAYS=0</code>); in business-day mode only 7 confidence scores shift and no decision changes (<code>tests/golden_legacy_v1.csv</code>).</p>
+<h2>Known limitations</h2>
+<ul>
+<li>No batched or netted settlements (one credit covering many payments).</li>
+<li>Synthetic noise and problem injection; real gateway-to-bank data would behave differently.</li>
+<li>Currency re-denominated (BRL treated as INR).</li>
+<li>No UPI in the real data.</li>
+<li>The controller trades coverage for safety under heavy reference noise (55% straight-through at 5×).</li>
+<li>Triage agreement (problem sent to the <em>expected</em> queue) is 74-81% on dev seeds; some cases are inherently judgment calls between REVIEW and ABSTAIN.</li>
+</ul>
+<h2>Run it</h2>
+<pre><code class="language-bash">pip install -r requirements-dev.txt
+
+# 1. Original 100-order synthetic demo
+python generate_data.py &amp;&amp; python reconcile.py &amp;&amp; python evaluate.py
+
+# 2. Real-data pipeline
+python download_data.py                       # fetches Olist CSVs into data/raw (not committed)
+python generate_realistic.py --seed 1 --n 6000 --out data_olist
+FC_DATA_DIR=$PWD/data_olist python reconcile.py
+FC_DATA_DIR=$PWD/data_olist python evaluate.py
+
+# 3. Full benchmark (about 3 minutes) -&gt; results/
+python benchmark.py            # add --quick for a fast smoke run
+
+# 4. Tests
+pytest -q tests
+</code></pre>
+<p>A small committed sample (<code>data_olist_sample/</code>, 400 real payments) lets you run step 2's reconcile and evaluate without downloading anything.</p>
+<p>Optional: copy <code>.env.example</code> to <code>.env</code> and set <code>ANTHROPIC_API_KEY</code> for LLM-written explanations.</p>
+<h2>Layout</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>reconcile.py</code></td>
+<td>Matching, contention, decisions, case types</td>
+</tr>
+<tr>
+<td><code>evaluate.py</code></td>
+<td>Grading against hidden ground truth, intervals</td>
+</tr>
+<tr>
+<td><code>baselines.py</code></td>
+<td>Comparison systems</td>
+</tr>
+<tr>
+<td><code>generate_realistic.py</code></td>
+<td>Olist-based dataset builder with injected problems</td>
+</tr>
+<tr>
+<td><code>benchmark.py</code></td>
+<td>Held-out seeds, placebo, sweeps, figures</td>
+</tr>
+<tr>
+<td><code>agent_explain.py</code></td>
+<td>Evidence-grounded explanations</td>
+</tr>
+<tr>
+<td><code>tests/</code></td>
+<td>36 tests: units, legacy regression, leakage, grounding</td>
+</tr>
+<tr>
+<td><code>docs/</code></td>
+<td>Case study page and PDF</td>
+</tr>
+</tbody>
+</table></body></html>
