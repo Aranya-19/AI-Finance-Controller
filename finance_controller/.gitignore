@@ -4,3 +4,7 @@ __pycache__/
 .env
 data/raw/
 data_olist/
+data_olist_sample/matches.csv
+data_olist_sample/exceptions.csv
+data_olist_sample/metrics.json
+data_olist_sample/unmatched_bank.csv
