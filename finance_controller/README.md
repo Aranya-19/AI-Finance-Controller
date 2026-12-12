@@ -22,7 +22,7 @@ Against an unrelated bank statement (placebo test) the controller auto-resolves 
 
 ![overview](results/figures/benchmark_overview.png)
 
-Interactive version: [`docs/dashboard.html`](docs/dashboard.html). Full tables with confidence intervals: [`results/benchmark_summary.md`](results/benchmark_summary.md).
+Interactive version: [`docs/dashboard.html`](../docs/dashboard.html). Full tables with confidence intervals: [`results/benchmark_summary.md`](results/benchmark_summary.md).
 
 ## Real data vs simulated data
 
@@ -133,4 +133,4 @@ Optional: copy `.env.example` to `.env` and set `ANTHROPIC_API_KEY` for LLM-writ
 | `benchmark.py` | Held-out seeds, placebo, sweeps, figures |
 | `agent_explain.py` | Evidence-grounded explanations |
 | `tests/` | 36 tests: units, legacy regression, leakage, grounding |
-| `docs/` | Case study page and PDF |
+| `../docs/` | Dashboard, case study page and PDF (served by GitHub Pages) |

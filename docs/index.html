@@ -48,7 +48,7 @@ pre{background:#f3f5f9;padding:1rem;border-radius:6px;overflow:auto}pre code{bac
 Against an unrelated bank statement (placebo test) the controller auto-resolves <strong>0 of 32,107</strong> rows; amount+date matching "reconciles" 22,811 of them.</p>
 <p><strong>What this does and does not show.</strong> The safety result comes from contention and duplicate handling: refusing to auto-resolve when two ledger rows claim one bank row, or when a lookalike credit exists. The controller does <strong>not</strong> beat the strict rules engine on straight-through rate (both about 90%). Its edge is safety and triage, not coverage.</p>
 <p><img alt="overview" src="figures/benchmark_overview.png" /></p>
-<p>Interactive version: <a href="docs/dashboard.html"><code>docs/dashboard.html</code></a>. Full tables with confidence intervals: <a href="https://github.com/Aranya-19/Razorpay-Buildthon--AI-Finance-Controller/blob/main/finance_controller/results/benchmark_summary.md"><code>results/benchmark_summary.md</code></a>.</p>
+<p>Interactive version: <a href="dashboard.html"><code>docs/dashboard.html</code></a>. Full tables with confidence intervals: <a href="https://github.com/Aranya-19/Razorpay-Buildthon--AI-Finance-Controller/blob/main/finance_controller/results/benchmark_summary.md"><code>results/benchmark_summary.md</code></a>.</p>
 <h2>Real data vs simulated data</h2>
 <p>No public dataset contains a payment gateway's ledger matched to a bank statement, so the benchmark is a hybrid. This is stated up front because it limits what the numbers mean.</p>
 <table>
